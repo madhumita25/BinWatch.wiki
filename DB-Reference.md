@@ -28,6 +28,11 @@ Sensor Table:
         "created_timestamp":1333065600000
         "last_sensed_timestamp":1333065600000
         "cleared_timestamp":1333065600000
+         "_id":"55e5e26c3dc3edcf54283569",
+        "temperature":28.9385,
+        "humidity":44,
+        "fill":"70",
+        "timestamp":1333065600000
 
     },
     ]
