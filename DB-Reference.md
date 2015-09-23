@@ -1,10 +1,3 @@
-#Welcome to the binWatch wiki!
-
-
-**Web URL** : http://binwatch-ghci.rhcloud.com/
-
-**Requirements Doc** : http://www.acehacker.com/ghci2015/project3.pdf
-
 
 ## DB REFERENCE
 
@@ -14,12 +7,12 @@ Master Table:
     {
         "_id":"55e5e26c3523045d3a387fda",
         "isActive":false,
-        "temperature":26.2627,
-        "humidity":14,
-        "binColor":"green",
         "latitude":-66.751149,
         "longitude":114.595133,
-        "date":1333065600000
+        "created_timestamp":1333065600000
+        "last_sensed_timestamp":1333065600000
+        "cleared_timestamp":1333065600000
+
     },
     {
         "_id":"55e5e26c3dc3edcf54283569",
