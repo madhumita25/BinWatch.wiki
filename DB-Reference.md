@@ -16,16 +16,16 @@ Master Table:
     },
     ]
 
+Sensor Table:
+    [
     {
         "_id":"55e5e26c3dc3edcf54283569",
-        "isActive":false,
         "temperature":28.9385,
         "humidity":44,
-        "binColor":"yellow",
-        "latitude":-13.241555,
-        "longitude":-34.684298,
-        "date":1333065600000
+        "fill":"70",
+        "timestamp":1333065600000
     },
+    ]
     {
         "_id":"55e5e26cc82b214c605e79bd",
         "isActive":true,
