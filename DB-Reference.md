@@ -7,8 +7,8 @@ Master Table:
     {
         "_id": ObjectId("56039f64990b1b67be000000"),
         "isActive":false,
-        "lat":-66.751149,
-        "long":114.595133,
+        "latitude":-66.751149,
+        "longitude":114.595133,
         "created_timestamp":1333065600000,
         "last_sensed_timestamp":1333065600000,
         "cleared_timestamp":1333065600000,
