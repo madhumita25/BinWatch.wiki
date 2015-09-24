@@ -11,7 +11,10 @@ Master Table:
         "long":114.595133,
         "created_timestamp":1333065600000,
         "last_sensed_timestamp":1333065600000,
-        "cleared_timestamp":1333065600000
+        "cleared_timestamp":1333065600000,
+        "temperature":28.9385, //latest values
+        "humidity":44, //latest values
+        "fill":"70"  //latest values
     }
     ]
 
